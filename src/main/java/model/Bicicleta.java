@@ -1,4 +1,4 @@
-//juan camilo meneses galeano 3144615
+//juan camilo meneses  3144615
 
 package model;
 
